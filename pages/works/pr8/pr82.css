@@ -1,0 +1,49 @@
+.news {
+    width: 50%;
+    margin: 0 auto;
+}
+section {
+    border: 1px solid black;
+    margin: 20px;
+}
+p, a{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    margin: 0 10px 20px 10px;
+}
+.a {
+    text-align: right;
+    margin: 0 10px 50px 0;
+}
+h2 {
+    margin: 10px;
+}
+img {
+    float: left;
+    border: 1px solid black;
+    margin: 10px;
+}
+ul{
+    padding: 0;
+    margin: 0;
+}
+li{
+    display: inline-block;
+}
+main ul {
+    background: rgb(118, 189, 255);
+}
+main li, main li a {
+    display: inline-block;
+}
+main li a{
+    text-decoration: none;
+    color: rgb(2, 10, 48);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    padding: 10px;
+}
+main li a:hover {
+    background: rgb(179, 246, 255);
+    color: rgb(5, 16, 172);
+}

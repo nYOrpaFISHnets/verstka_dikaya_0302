@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF=8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="widht=device-width, initital-scale=1.0">
+    <title>shakleina site</title>
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body>
+    <header>
+        <h1>Персональный сайт Шаклеиной Софьи</h1>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Главная</a></li>
+                <li><a href="news.html">Новости</a></li>
+                <li><a href="personal.html">Личный кабинет</a></li>
+                <li><a href="works/works.html">Мои работы</a></li>
+                <li><a href="register.html">Регистрация</a></li>
+                <li><a href="login.html">Вход</a></li>
+                <li><a href="works/pr4/map/map.html">Карта</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+     <form>
+        <fieldset>
+            <legend>Регистрация</legend>
+            <p>
+                <label>Фамилия:
+            <input type="text" name="surname" size="30" maxlength="35"></label>
+            </p>
+            <p>
+                <label>Имя:
+            <input type="text" name="name" size="30" maxlength="35"></label>
+            </p>
+            <p>
+                <label>Отчество:
+            <input type="text" name="patronymic" size="30" maxlength="35"></label>
+            </p>
+            <p>Email:</p>
+            <input type="text" name="email" size="20" maxlength="30">
+            <p>Пароль:</p>
+            <input type="password" name="password" size="20" maxlength="25">
+            <p>Потверждение пароля:</p>
+            <input type="password" name="password" size="20" maxlength="25">
+            <p>Дата рождения:</p>
+            <input type="text" name="number" size="4" maxlength="4" value="1">
+            <select>
+                <optgroup label="Месяц">
+                    <option value="1">Январь</option>
+                    <option value="2">Февраль</option>
+                    <option value="3">Март</option>
+                    <option value="4">Апрель</option>
+                    <option value="5">Май</option>
+                    <option value="6">Июнь</option>
+                    <option value="7">Июль</option>
+                    <option value="8">Август</option>
+                    <option value="9">Сентябрь</option>
+                    <option value="10">Октябрь</option>
+                    <option value="11">Ноябрь</option>
+                    <option value="12">Декабрь</option>
+                </optgroup>
+                <input type="text" name="year" size="4" maxlength="4" value="1950">
+                <p>Согласны на обработку персональных данных?</p>
+                <input name="sogl" type="radio" value="no">
+                <label>Я не согласен(-на)</label>
+                <input name="sogl" type="radio" value="yes">
+                <label>Я согласен(-на)</label>
+            </select>
+            <button type="submit">Зарегистрироваться</button>
+        </fieldset>
+    </form>
+    </main>
+    <footer>
+      © Шаклеина Софья
+    </footer>
+</body>
+</html>

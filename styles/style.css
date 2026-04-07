@@ -1,0 +1,93 @@
+body{
+    background-color: #48dac6;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(25, 104, 91);
+    font-size: 15px;
+}
+h1{
+    font-size: 25px;
+    color: rgb(2, 83, 79);
+}
+h2{
+    font-size: 20px;
+    color: rgb(2, 83, 79);
+}
+h3{
+    font-size: 15px;
+    color: rgb(2, 83, 79);
+}
+.top{
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    background: rgb(255, 255, 255);
+    padding: 10px;
+}
+.prew1 {
+    background: url("../img/logotype-icon_1134231-16993.avif");
+    width: 150px;
+    height: 150px;
+    background-size: cover;
+}
+.prew2 {
+    background: url("../img/logotype-icon_1134231-16993.avif");
+    width: 150px;
+    height: 150px;
+    background-size: cover;
+}
+.prew3 {
+    background: url("../img/logotype-icon_1134231-16993.avif");
+    width: 150px;
+    height: 150px;
+    background-size: cover;
+}
+ul li {
+    display: inline-block;
+}
+ul {
+    background: rgba(255, 255, 255, 0.479);
+}
+li {
+    padding: 10px;
+}
+.nav {
+    background: url("../img/skills-line-illustration_120816-30662.avif");
+    width: 150px;
+    height: 150px;
+    background-size: cover;
+    margin: 30px 10px;
+}
+.kurs {
+    background: url("../img/illustration-design-online-study_362714-8793.avif");
+    width: 150px;
+    height: 150px;
+    background-size: cover;
+    margin: 30px 10px;
+}
+.navichek {
+    display: flex;
+    border: 2px solid rgba(255, 255, 255, 0.479);
+    padding: 10px;
+    gap: 20px;
+}
+.content{
+    display: flex;
+}
+main{
+    width: 85%;
+}
+aside{
+    width: 15%;
+}
+.navik{
+    display: flex;
+}
+aside{
+    background: rgba(255, 255, 255, 0.479);
+    padding: 10px;
+}
+.start {
+    border: 2px solid rgba(255, 255, 255, 0.479);
+    padding: 10px;
+    display: inline-block;
+}

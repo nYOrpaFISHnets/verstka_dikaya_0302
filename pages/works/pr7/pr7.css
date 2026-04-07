@@ -1,0 +1,70 @@
+.p1 {
+    text-align: right;
+}
+.p2{
+    text-indent: 40px;
+}
+.p3 {
+    line-height: normal;
+}
+.p4 {
+    width: 50px;
+    height: auto;
+    vertical-align:text-bottom;
+}
+.p5{
+    word-spacing: 100px;
+}
+.p6{
+    letter-spacing: 3px;
+}
+.p7 {
+    white-space: nowrap;
+}
+.p8 {
+    tab-size: 16;
+}
+.p9{
+    text-transform:uppercase;
+}
+.p10{
+    direction: rtl;
+}
+#a {
+    unicode-bidi:embed;
+}
+#b {
+    text-decoration: underline;
+}
+#c:first-letter {
+  font-size: 2em;
+  margin-right: 2px; 
+  color: #c50000;
+  font-weight: bold;
+  text-shadow: -1px -1px 1px white, 1px 1px 1px #9E9D99;
+}
+
+#d {
+    quotes:'*''*';
+}
+#e {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+#f {
+    font-style: italic;
+}
+#g {
+    font-variant: small-caps;
+}
+#h {
+    font-weight: bold;
+}
+#i {
+    font-size: small;
+}
+#j {
+    color: rgb(0, 255, 221);
+}
+#k {
+    font: italic bold 15px 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
